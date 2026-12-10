@@ -13,4 +13,7 @@ require('obsidian').setup {
       path = '~/obsidian-vault/',
     },
   },
+  link = {
+    style = 'markdown',
+  },
 }
