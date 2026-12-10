@@ -21,4 +21,7 @@ require('obsidian').setup {
       path = '/mnt/SharedData/myFiles/Obsidian/workVault/',
     },
   },
+  link = {
+    style = 'markdown',
+  },
 }
