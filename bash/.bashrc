@@ -17,6 +17,7 @@ alias lrsu='systemctl list-units --type=service --state=running --user'
 alias rs='exec $SHELL'
 alias radbus_on='sudo ip link set can0 type can bitrate 250000 sample-point 0.5 dbitrate 1000000 dsample-point 0.5 fd on && sudo ip link set can0 up'
 alias radbus_off='sudo ip link set can0 down'
+alias esp-idf='source /home/alvin/.espressif/tools/activate_idf_v6.1.sh'
 
 # Shell functions
 reboot-windows() {
