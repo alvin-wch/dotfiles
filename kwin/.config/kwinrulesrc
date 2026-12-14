@@ -15,5 +15,4 @@ wmclasscomplete=true
 wmclassmatch=1
 
 [General]
-count=2
-rules=990127d5-582a-4ff9-959d-7193aef2abd6,5320a85a-e4c7-47e5-a311-ac653801aecc
+Order=990127d5-582a-4ff9-959d-7193aef2abd6,5320a85a-e4c7-47e5-a311-ac653801aecc
