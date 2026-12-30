@@ -1,0 +1,12 @@
+[Appearance]
+AutoHideTabBar=true
+ColorScheme=konsole:Breeze.colorscheme
+ShowPaneHeaders=false
+ShowScrollBar=false
+TabBarPosition=Bottom
+
+[Behavior]
+ConfirmMultilinePaste=false
+
+[Terminal]
+TitleFormat={directory} : {command}
