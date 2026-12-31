@@ -1,18 +1,18 @@
+[112142f9-545e-4f96-b8c4-d848a5f90126]
+Description=Window settings for org.kde.kwi
+shortcut=Alt+K
+shortcutrule=2
+title=~ : bash — Kwi
+types=1
+wmclass=kwi org.kde.kwi
+wmclasscomplete=true
+wmclassmatch=1
+
 [5320a85a-e4c7-47e5-a311-ac653801aecc]
 Description=Start window in main screen
 ignoregeometry=true
 ignoregeometryrule=3
 types=417
 
-[990127d5-582a-4ff9-959d-7193aef2abd6]
-Description=Window settings for org.kde.konsole
-shortcut=Alt+K
-shortcutrule=2
-title=~ : bash — Konsole
-types=1
-wmclass=konsole org.kde.konsole
-wmclasscomplete=true
-wmclassmatch=1
-
 [General]
-Order=990127d5-582a-4ff9-959d-7193aef2abd6,5320a85a-e4c7-47e5-a311-ac653801aecc
+Order=112142f9-545e-4f96-b8c4-d848a5f90126,5320a85a-e4c7-47e5-a311-ac653801aecc
