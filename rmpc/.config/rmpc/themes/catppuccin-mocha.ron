@@ -271,12 +271,6 @@
         "header_element_5": Split(direction: Horizontal, panes: [
             (size: "100%", pane: Pane(Property(content: [
                 (kind: Transform(Replace(content:
-                    (kind: Property(Song(Artist)), style: (fg: "#f9e2af"),
-                        default: (kind: Text("Unknown Artist"), style: (fg: "#45475a"))
-                    ), replacements: [(match:  "", replace: (kind: Group([(kind: Text("Unknown Artist"), style: (fg: "#45475a"))])))]
-                ))),
-                (kind: Text(" - "), style: (fg: "#b4befe")),
-                (kind: Transform(Replace(content:
                     (kind: Property(Song(Album)),style: (fg: "#94e2d5" ),
                         default: (kind: Text("Unknown Album"), style: (fg: "#45475a"))
                     ), replacements: [(match:  "", replace: (kind: Group([(kind: Text("Unknown Album"), style: (fg: "#45475a"))])))]
@@ -308,16 +302,21 @@
         "header_element_8": Split(direction: Horizontal, panes: [
             (size: "100%", pane: Pane(Property(content: [
                 (kind: Transform(Replace(content:
+                    (kind: Property(Song(Artist)), style: (fg: "#f9e2af"),
+                        default: (kind: Text("Unknown Artist"), style: (fg: "#45475a"))
+                    ), replacements: [(match:  "", replace: (kind: Group([(kind: Text("Unknown Artist"), style: (fg: "#45475a"))])))]
+                ))),
+                /*(kind: Text(" - "), style: (fg: "#b4befe")),
+                (kind: Transform(Replace(content:
                     (kind: Property(Song(Other("albumartist"))),style: (fg: "#f9e2af"),
                         default: (kind: Text("Unknown Albumartist"), style: (fg: "#45475a"))
                     ), replacements: [(match:  "", replace: (kind: Group([(kind: Text("Unknown Albumartist"), style: (fg: "#45475a"))])))]
                 ))),
-                (kind: Text(" - "), style: (fg: "#b4befe")),
                 (kind: Transform(Replace(content:
                     (kind: Property(Song(Other("composer"))),style: (fg: "#f9e2af"),
                         default: (kind: Text("Unknown Composer"), style: (fg: "#45475a"))
                     ), replacements: [(match:  "", replace: (kind: Group([(kind: Text("Unknown Composer"), style: (fg: "#45475a"))])))]
-                ))),
+                ))),*/
             ], align: Center, scroll_speed: 6))),
         ]),
         "header_element_9": Split(direction: Horizontal, panes: [
